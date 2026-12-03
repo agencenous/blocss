@@ -1,3 +1,7 @@
+## v0.4.1
+
+- Update dependencies
+
 ## v0.4.0
 
 - Add support for font.family
