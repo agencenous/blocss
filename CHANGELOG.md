@@ -3,6 +3,7 @@
 ## v0.4.2
 
 - Force production mode in babel
+- Update dependencies
 
 ## v0.4.1
 
